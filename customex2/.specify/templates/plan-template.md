@@ -31,7 +31,22 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+| Principle | Gate | Status |
+|-----------|------|--------|
+| Simplicity | Feature is within defined scope (no mobile-first, real-time collab, complex image editing, inventory, multi-vendor) | ☐ |
+| Simplicity | No unnecessary complexity; justification documented if exceeding baseline | ☐ |
+| Clarity | TypeScript strict mode; no `any` types; explicit return types | ☐ |
+| Clarity | Follows file structure and naming conventions | ☐ |
+| Reliability | Money in cents; server-side calculations; order snapshots | ☐ |
+| Reliability | Order state machine transitions enforced | ☐ |
+| Maintainability | Business logic in hooks/server functions, not components | ☐ |
+| Maintainability | Tests planned for money, state machine, auth guards, webhooks | ☐ |
+| Security | Auth verified in all Convex functions; admin role checked | ☐ |
+| Security | Input validation on client AND server | ☐ |
+| Performance | Next.js Image component; lazy loading; pagination | ☐ |
+| UX | Loading states for all async actions | ☐ |
+| UX | Human-readable, actionable error messages | ☐ |
+| i18n | EN/ES translations for user-facing content | ☐ |
 
 ## Project Structure
 

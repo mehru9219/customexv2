@@ -1,0 +1,346 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "update": "Update",
+    "confirm": "Confirm",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "clear": "Clear",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No",
+    "or": "or",
+    "and": "and"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "boxes": "Custom Boxes",
+    "toteBags": "Tote Bags",
+    "cart": "Cart",
+    "dashboard": "Dashboard",
+    "orders": "Orders",
+    "savedDesigns": "Saved Designs",
+    "settings": "Settings",
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "admin": "Admin"
+  },
+  "home": {
+    "hero": {
+      "title": "Custom Boxes & Tote Bags",
+      "subtitle": "Design your perfect packaging with our easy-to-use customizer",
+      "ctaBoxes": "Design Custom Boxes",
+      "ctaTotes": "Create Tote Bags"
+    },
+    "features": {
+      "title": "Why Choose BoxTote?",
+      "quality": {
+        "title": "Premium Quality",
+        "description": "High-quality materials for lasting impressions"
+      },
+      "customization": {
+        "title": "Full Customization",
+        "description": "Upload your designs and see real-time previews"
+      },
+      "shipping": {
+        "title": "Fast Shipping",
+        "description": "Quick turnaround and reliable delivery"
+      }
+    }
+  },
+  "products": {
+    "title": "Our Products",
+    "boxes": "Custom Boxes",
+    "toteBags": "Tote Bags",
+    "customize": "Customize",
+    "startingAt": "Starting at",
+    "viewDetails": "View Details",
+    "noProducts": "No products available",
+    "loadMore": "Load More"
+  },
+  "customizer": {
+    "title": "Customize Your {productType}",
+    "preview": "Preview",
+    "options": "Options",
+    "uploadImage": "Upload Image",
+    "dragAndDrop": "Drag and drop your image here",
+    "browseFiles": "Browse Files",
+    "supportedFormats": "Supported formats: PNG, JPG, SVG",
+    "maxFileSize": "Max file size: 10MB",
+    "removeImage": "Remove Image",
+    "imagePosition": "Image Position",
+    "imageScale": "Scale",
+    "imageRotation": "Rotation",
+    "printSide": "Print Side",
+    "frontOnly": "Front Only",
+    "frontAndBack": "Front & Back",
+    "addToCart": "Add to Cart",
+    "saveDesign": "Save Design",
+    "designSaved": "Design saved successfully",
+    "designName": "Design Name",
+    "enterDesignName": "Enter a name for your design",
+    "quantity": "Quantity",
+    "unitPrice": "Unit Price",
+    "totalPrice": "Total Price",
+    "selectOption": "Select {optionName}",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "items": "{count, plural, one {# item} other {# items}}",
+    "item": "Item",
+    "price": "Price",
+    "quantity": "Quantity",
+    "total": "Total",
+    "remove": "Remove",
+    "updateQuantity": "Update Quantity",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "discount": "Discount",
+    "discountCode": "Discount Code",
+    "applyCode": "Apply",
+    "invalidCode": "Invalid discount code",
+    "codeApplied": "Discount applied",
+    "orderTotal": "Order Total",
+    "proceedToCheckout": "Proceed to Checkout",
+    "secureCheckout": "Secure checkout powered by Stripe"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shippingAddress": "Shipping Address",
+    "fullName": "Full Name",
+    "addressLine1": "Address Line 1",
+    "addressLine2": "Address Line 2 (Optional)",
+    "city": "City",
+    "state": "State",
+    "zipCode": "ZIP Code",
+    "country": "Country",
+    "phone": "Phone Number",
+    "orderSummary": "Order Summary",
+    "payNow": "Pay Now",
+    "processing": "Processing...",
+    "paymentError": "Payment failed. Please try again.",
+    "requiredField": "This field is required"
+  },
+  "orderSuccess": {
+    "title": "Order Confirmed!",
+    "thankYou": "Thank you for your order",
+    "orderNumber": "Order Number",
+    "confirmationEmail": "A confirmation email has been sent to your email address.",
+    "viewOrder": "View Order Details",
+    "continueShopping": "Continue Shopping"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back, {name}!",
+    "recentOrders": "Recent Orders",
+    "viewAllOrders": "View All Orders",
+    "savedDesigns": "Saved Designs",
+    "viewAllDesigns": "View All Designs",
+    "noOrders": "You haven't placed any orders yet",
+    "noDesigns": "You haven't saved any designs yet",
+    "startDesigning": "Start Designing"
+  },
+  "orders": {
+    "title": "My Orders",
+    "orderNumber": "Order #{number}",
+    "placed": "Placed on {date}",
+    "status": "Status",
+    "total": "Total",
+    "items": "Items",
+    "viewDetails": "View Details",
+    "trackOrder": "Track Order",
+    "noOrders": "No orders found",
+    "statuses": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "sent_to_manufacturer": "In Production",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    },
+    "statusDescriptions": {
+      "pending": "Your order is being reviewed",
+      "accepted": "Your order has been accepted and is being prepared",
+      "sent_to_manufacturer": "Your order is being manufactured",
+      "delivered": "Your order has been delivered",
+      "cancelled": "Your order has been cancelled"
+    }
+  },
+  "orderDetail": {
+    "title": "Order Details",
+    "orderNumber": "Order #{number}",
+    "placedOn": "Placed on {date}",
+    "currentStatus": "Current Status",
+    "timeline": "Order Timeline",
+    "items": "Order Items",
+    "shippingAddress": "Shipping Address",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "discount": "Discount",
+    "total": "Total",
+    "needHelp": "Need Help?",
+    "contactSupport": "Contact Support"
+  },
+  "designs": {
+    "title": "Saved Designs",
+    "noDesigns": "No saved designs",
+    "startDesigning": "Start creating your first design",
+    "createNew": "Create New Design",
+    "lastModified": "Last modified {date}",
+    "actions": {
+      "edit": "Edit Design",
+      "duplicate": "Duplicate",
+      "rename": "Rename",
+      "delete": "Delete",
+      "addToCart": "Add to Cart"
+    },
+    "deleteConfirm": {
+      "title": "Delete Design",
+      "message": "Are you sure you want to delete this design? This action cannot be undone.",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "renameDialog": {
+      "title": "Rename Design",
+      "placeholder": "Enter new name",
+      "save": "Save",
+      "cancel": "Cancel"
+    }
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "orders": "Orders",
+      "products": "Products",
+      "settings": "Settings"
+    },
+    "dashboard": {
+      "title": "Admin Dashboard",
+      "pendingOrders": "Pending Orders",
+      "todayOrders": "Today's Orders",
+      "weekRevenue": "This Week",
+      "monthRevenue": "This Month",
+      "recentOrders": "Recent Orders",
+      "viewAll": "View All"
+    },
+    "orders": {
+      "title": "Order Management",
+      "filterByStatus": "Filter by Status",
+      "allStatuses": "All Statuses",
+      "noOrders": "No orders found",
+      "updateStatus": "Update Status",
+      "statusNote": "Add a note (optional)",
+      "confirmStatusChange": "Confirm Status Change",
+      "statusChangeWarning": "This will notify the customer via email.",
+      "actions": {
+        "accept": "Accept Order",
+        "sendToManufacturer": "Send to Manufacturer",
+        "markDelivered": "Mark as Delivered",
+        "cancel": "Cancel Order"
+      }
+    },
+    "products": {
+      "title": "Product Management",
+      "addProduct": "Add Product",
+      "editProduct": "Edit Product",
+      "productName": "Product Name",
+      "productType": "Product Type",
+      "basePrice": "Base Price",
+      "description": "Description",
+      "active": "Active",
+      "inactive": "Inactive",
+      "fields": "Product Fields",
+      "addField": "Add Field",
+      "fieldName": "Field Name",
+      "fieldType": "Field Type",
+      "fieldOptions": "Options",
+      "priceModifier": "Price Modifier",
+      "required": "Required",
+      "noProducts": "No products found",
+      "confirmDelete": "Are you sure you want to delete this product?",
+      "productSaved": "Product saved successfully",
+      "productDeleted": "Product deleted successfully"
+    },
+    "settings": {
+      "title": "Settings",
+      "general": "General Settings",
+      "storeName": "Store Name",
+      "storeEmail": "Store Email",
+      "manufacturerEmail": "Manufacturer Email",
+      "taxRate": "Tax Rate (%)",
+      "shipping": "Shipping Settings",
+      "defaultShippingCost": "Default Shipping Cost",
+      "freeShippingThreshold": "Free Shipping Threshold",
+      "notifications": "Notification Settings",
+      "emailNotifications": "Email Notifications",
+      "saveSettings": "Save Settings",
+      "settingsSaved": "Settings saved successfully"
+    }
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "continueWithGoogle": "Continue with Google",
+    "orContinueWith": "Or continue with"
+  },
+  "footer": {
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "faq": "FAQ",
+    "copyright": "© {year} BoxTote. All rights reserved."
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Please enter a valid email address",
+    "phone": "Please enter a valid phone number",
+    "zipCode": "Please enter a valid ZIP code",
+    "minLength": "Must be at least {min} characters",
+    "maxLength": "Must be at most {max} characters",
+    "minValue": "Must be at least {min}",
+    "maxValue": "Must be at most {max}",
+    "invalidFormat": "Invalid format"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "networkError": "Network error. Please check your connection.",
+    "notFound": "Page not found",
+    "unauthorized": "You are not authorized to view this page",
+    "forbidden": "Access denied",
+    "serverError": "Server error. Please try again later."
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu",
+    "loading": "Loading content",
+    "languageSelector": "Select language"
+  }
+}

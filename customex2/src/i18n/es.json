@@ -1,0 +1,346 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "retry": "Reintentar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "update": "Actualizar",
+    "confirm": "Confirmar",
+    "close": "Cerrar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "clear": "Limpiar",
+    "all": "Todos",
+    "none": "Ninguno",
+    "yes": "Sí",
+    "no": "No",
+    "or": "o",
+    "and": "y"
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "boxes": "Cajas Personalizadas",
+    "toteBags": "Bolsas de Tela",
+    "cart": "Carrito",
+    "dashboard": "Panel de Control",
+    "orders": "Pedidos",
+    "savedDesigns": "Diseños Guardados",
+    "settings": "Configuración",
+    "signIn": "Iniciar Sesión",
+    "signOut": "Cerrar Sesión",
+    "admin": "Administrador"
+  },
+  "home": {
+    "hero": {
+      "title": "Cajas y Bolsas de Tela Personalizadas",
+      "subtitle": "Diseña tu empaque perfecto con nuestro personalizador fácil de usar",
+      "ctaBoxes": "Diseñar Cajas",
+      "ctaTotes": "Crear Bolsas de Tela"
+    },
+    "features": {
+      "title": "¿Por Qué Elegir BoxTote?",
+      "quality": {
+        "title": "Calidad Premium",
+        "description": "Materiales de alta calidad para impresiones duraderas"
+      },
+      "customization": {
+        "title": "Personalización Total",
+        "description": "Sube tus diseños y ve vistas previas en tiempo real"
+      },
+      "shipping": {
+        "title": "Envío Rápido",
+        "description": "Producción rápida y entrega confiable"
+      }
+    }
+  },
+  "products": {
+    "title": "Nuestros Productos",
+    "boxes": "Cajas Personalizadas",
+    "toteBags": "Bolsas de Tela",
+    "customize": "Personalizar",
+    "startingAt": "Desde",
+    "viewDetails": "Ver Detalles",
+    "noProducts": "No hay productos disponibles",
+    "loadMore": "Cargar Más"
+  },
+  "customizer": {
+    "title": "Personaliza Tu {productType}",
+    "preview": "Vista Previa",
+    "options": "Opciones",
+    "uploadImage": "Subir Imagen",
+    "dragAndDrop": "Arrastra y suelta tu imagen aquí",
+    "browseFiles": "Explorar Archivos",
+    "supportedFormats": "Formatos soportados: PNG, JPG, SVG",
+    "maxFileSize": "Tamaño máximo: 10MB",
+    "removeImage": "Eliminar Imagen",
+    "imagePosition": "Posición de Imagen",
+    "imageScale": "Escala",
+    "imageRotation": "Rotación",
+    "printSide": "Lado de Impresión",
+    "frontOnly": "Solo Frente",
+    "frontAndBack": "Frente y Dorso",
+    "addToCart": "Agregar al Carrito",
+    "saveDesign": "Guardar Diseño",
+    "designSaved": "Diseño guardado exitosamente",
+    "designName": "Nombre del Diseño",
+    "enterDesignName": "Ingresa un nombre para tu diseño",
+    "quantity": "Cantidad",
+    "unitPrice": "Precio Unitario",
+    "totalPrice": "Precio Total",
+    "selectOption": "Seleccionar {optionName}",
+    "required": "Requerido",
+    "optional": "Opcional"
+  },
+  "cart": {
+    "title": "Carrito de Compras",
+    "empty": "Tu carrito está vacío",
+    "continueShopping": "Continuar Comprando",
+    "items": "{count, plural, one {# artículo} other {# artículos}}",
+    "item": "Artículo",
+    "price": "Precio",
+    "quantity": "Cantidad",
+    "total": "Total",
+    "remove": "Eliminar",
+    "updateQuantity": "Actualizar Cantidad",
+    "subtotal": "Subtotal",
+    "tax": "Impuesto",
+    "discount": "Descuento",
+    "discountCode": "Código de Descuento",
+    "applyCode": "Aplicar",
+    "invalidCode": "Código de descuento inválido",
+    "codeApplied": "Descuento aplicado",
+    "orderTotal": "Total del Pedido",
+    "proceedToCheckout": "Proceder al Pago",
+    "secureCheckout": "Pago seguro con Stripe"
+  },
+  "checkout": {
+    "title": "Finalizar Compra",
+    "shippingAddress": "Dirección de Envío",
+    "fullName": "Nombre Completo",
+    "addressLine1": "Dirección Línea 1",
+    "addressLine2": "Dirección Línea 2 (Opcional)",
+    "city": "Ciudad",
+    "state": "Estado",
+    "zipCode": "Código Postal",
+    "country": "País",
+    "phone": "Número de Teléfono",
+    "orderSummary": "Resumen del Pedido",
+    "payNow": "Pagar Ahora",
+    "processing": "Procesando...",
+    "paymentError": "El pago falló. Por favor intenta de nuevo.",
+    "requiredField": "Este campo es requerido"
+  },
+  "orderSuccess": {
+    "title": "¡Pedido Confirmado!",
+    "thankYou": "Gracias por tu pedido",
+    "orderNumber": "Número de Pedido",
+    "confirmationEmail": "Se ha enviado un correo de confirmación a tu dirección de email.",
+    "viewOrder": "Ver Detalles del Pedido",
+    "continueShopping": "Continuar Comprando"
+  },
+  "dashboard": {
+    "title": "Panel de Control",
+    "welcome": "¡Bienvenido de nuevo, {name}!",
+    "recentOrders": "Pedidos Recientes",
+    "viewAllOrders": "Ver Todos los Pedidos",
+    "savedDesigns": "Diseños Guardados",
+    "viewAllDesigns": "Ver Todos los Diseños",
+    "noOrders": "Aún no has realizado ningún pedido",
+    "noDesigns": "Aún no has guardado ningún diseño",
+    "startDesigning": "Empezar a Diseñar"
+  },
+  "orders": {
+    "title": "Mis Pedidos",
+    "orderNumber": "Pedido #{number}",
+    "placed": "Realizado el {date}",
+    "status": "Estado",
+    "total": "Total",
+    "items": "Artículos",
+    "viewDetails": "Ver Detalles",
+    "trackOrder": "Rastrear Pedido",
+    "noOrders": "No se encontraron pedidos",
+    "statuses": {
+      "pending": "Pendiente",
+      "accepted": "Aceptado",
+      "sent_to_manufacturer": "En Producción",
+      "delivered": "Entregado",
+      "cancelled": "Cancelado"
+    },
+    "statusDescriptions": {
+      "pending": "Tu pedido está siendo revisado",
+      "accepted": "Tu pedido ha sido aceptado y está siendo preparado",
+      "sent_to_manufacturer": "Tu pedido está siendo fabricado",
+      "delivered": "Tu pedido ha sido entregado",
+      "cancelled": "Tu pedido ha sido cancelado"
+    }
+  },
+  "orderDetail": {
+    "title": "Detalles del Pedido",
+    "orderNumber": "Pedido #{number}",
+    "placedOn": "Realizado el {date}",
+    "currentStatus": "Estado Actual",
+    "timeline": "Línea de Tiempo del Pedido",
+    "items": "Artículos del Pedido",
+    "shippingAddress": "Dirección de Envío",
+    "orderSummary": "Resumen del Pedido",
+    "subtotal": "Subtotal",
+    "tax": "Impuesto",
+    "discount": "Descuento",
+    "total": "Total",
+    "needHelp": "¿Necesitas Ayuda?",
+    "contactSupport": "Contactar Soporte"
+  },
+  "designs": {
+    "title": "Diseños Guardados",
+    "noDesigns": "No hay diseños guardados",
+    "startDesigning": "Empieza a crear tu primer diseño",
+    "createNew": "Crear Nuevo Diseño",
+    "lastModified": "Última modificación {date}",
+    "actions": {
+      "edit": "Editar Diseño",
+      "duplicate": "Duplicar",
+      "rename": "Renombrar",
+      "delete": "Eliminar",
+      "addToCart": "Agregar al Carrito"
+    },
+    "deleteConfirm": {
+      "title": "Eliminar Diseño",
+      "message": "¿Estás seguro de que deseas eliminar este diseño? Esta acción no se puede deshacer.",
+      "confirm": "Eliminar",
+      "cancel": "Cancelar"
+    },
+    "renameDialog": {
+      "title": "Renombrar Diseño",
+      "placeholder": "Ingresa el nuevo nombre",
+      "save": "Guardar",
+      "cancel": "Cancelar"
+    }
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Panel",
+      "orders": "Pedidos",
+      "products": "Productos",
+      "settings": "Configuración"
+    },
+    "dashboard": {
+      "title": "Panel de Administración",
+      "pendingOrders": "Pedidos Pendientes",
+      "todayOrders": "Pedidos de Hoy",
+      "weekRevenue": "Esta Semana",
+      "monthRevenue": "Este Mes",
+      "recentOrders": "Pedidos Recientes",
+      "viewAll": "Ver Todos"
+    },
+    "orders": {
+      "title": "Gestión de Pedidos",
+      "filterByStatus": "Filtrar por Estado",
+      "allStatuses": "Todos los Estados",
+      "noOrders": "No se encontraron pedidos",
+      "updateStatus": "Actualizar Estado",
+      "statusNote": "Agregar una nota (opcional)",
+      "confirmStatusChange": "Confirmar Cambio de Estado",
+      "statusChangeWarning": "Esto notificará al cliente por correo electrónico.",
+      "actions": {
+        "accept": "Aceptar Pedido",
+        "sendToManufacturer": "Enviar a Fabricación",
+        "markDelivered": "Marcar como Entregado",
+        "cancel": "Cancelar Pedido"
+      }
+    },
+    "products": {
+      "title": "Gestión de Productos",
+      "addProduct": "Agregar Producto",
+      "editProduct": "Editar Producto",
+      "productName": "Nombre del Producto",
+      "productType": "Tipo de Producto",
+      "basePrice": "Precio Base",
+      "description": "Descripción",
+      "active": "Activo",
+      "inactive": "Inactivo",
+      "fields": "Campos del Producto",
+      "addField": "Agregar Campo",
+      "fieldName": "Nombre del Campo",
+      "fieldType": "Tipo de Campo",
+      "fieldOptions": "Opciones",
+      "priceModifier": "Modificador de Precio",
+      "required": "Requerido",
+      "noProducts": "No se encontraron productos",
+      "confirmDelete": "¿Estás seguro de que deseas eliminar este producto?",
+      "productSaved": "Producto guardado exitosamente",
+      "productDeleted": "Producto eliminado exitosamente"
+    },
+    "settings": {
+      "title": "Configuración",
+      "general": "Configuración General",
+      "storeName": "Nombre de la Tienda",
+      "storeEmail": "Correo de la Tienda",
+      "manufacturerEmail": "Correo del Fabricante",
+      "taxRate": "Tasa de Impuesto (%)",
+      "shipping": "Configuración de Envío",
+      "defaultShippingCost": "Costo de Envío Predeterminado",
+      "freeShippingThreshold": "Umbral de Envío Gratuito",
+      "notifications": "Configuración de Notificaciones",
+      "emailNotifications": "Notificaciones por Correo",
+      "saveSettings": "Guardar Configuración",
+      "settingsSaved": "Configuración guardada exitosamente"
+    }
+  },
+  "auth": {
+    "signIn": "Iniciar Sesión",
+    "signUp": "Registrarse",
+    "signOut": "Cerrar Sesión",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "forgotPassword": "¿Olvidaste tu Contraseña?",
+    "noAccount": "¿No tienes una cuenta?",
+    "hasAccount": "¿Ya tienes una cuenta?",
+    "continueWithGoogle": "Continuar con Google",
+    "orContinueWith": "O continuar con"
+  },
+  "footer": {
+    "about": "Sobre Nosotros",
+    "contact": "Contacto",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "faq": "Preguntas Frecuentes",
+    "copyright": "© {year} BoxTote. Todos los derechos reservados."
+  },
+  "validation": {
+    "required": "Este campo es requerido",
+    "email": "Por favor ingresa un correo electrónico válido",
+    "phone": "Por favor ingresa un número de teléfono válido",
+    "zipCode": "Por favor ingresa un código postal válido",
+    "minLength": "Debe tener al menos {min} caracteres",
+    "maxLength": "Debe tener como máximo {max} caracteres",
+    "minValue": "Debe ser al menos {min}",
+    "maxValue": "Debe ser como máximo {max}",
+    "invalidFormat": "Formato inválido"
+  },
+  "errors": {
+    "generic": "Algo salió mal. Por favor intenta de nuevo.",
+    "networkError": "Error de red. Por favor verifica tu conexión.",
+    "notFound": "Página no encontrada",
+    "unauthorized": "No estás autorizado para ver esta página",
+    "forbidden": "Acceso denegado",
+    "serverError": "Error del servidor. Por favor intenta más tarde."
+  },
+  "accessibility": {
+    "skipToContent": "Saltar al contenido principal",
+    "menu": "Menú",
+    "closeMenu": "Cerrar menú",
+    "openMenu": "Abrir menú",
+    "loading": "Cargando contenido",
+    "languageSelector": "Seleccionar idioma"
+  }
+}
